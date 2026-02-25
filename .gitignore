@@ -482,3 +482,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+# Bỏ qua các file chứa thông tin bảo mật
+appsettings.json
+appsettings.Development.json
